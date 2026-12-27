@@ -1,0 +1,8 @@
+dependencies:
+  cmake_utilities: 0.*
+  idf: '>=5.4'
+description: Driver for the BQ25895 I2C controlled single cell 5A battery charger
+issues: https://github.com/Nicolai-Electronics/esp32-component-bq25895/issues
+license: MIT
+repository: git://github.com/Nicolai-Electronics/esp32-component-bq25895.git
+url: https://github.com/Nicolai-Electronics/esp32-component-bq25895
